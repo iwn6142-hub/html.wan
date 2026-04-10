@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website PKL Irwan</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #006996;
+    }
+
+    header {
+      background: #1e3a5f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background: #2c5282;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    nav button:hover {
+      background: #1a365d;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    h2 {
+      color: #1e3a5f;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Website Pembelajaran selama PKL</h1>
+  <p>Irwan Heryanto</p>
+</header>
+
+<nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('tanggal')">Tanggal</button>
+  <button onclick="showPage('kegiatan')">Kegiatan</button>
+  <button onclick="showPage('profil')">Profil</button>
+</nav>
+
+<div class="container">
+
+  <!-- HOME -->
+  <div id="home" class="page">
+    <div class="card">
+      <h2>Home</h2>
+      <p>Selamat datang di website pembelajaran PKL.</p>
+      <p>Website ini berisi kegiatan dan pengalaman selama Praktik Kerja Lapangan.</p>
+    </div>
+  </div>
+
+  <!-- TANGGAL -->
+  <div id="tanggal" class="page hidden">
+    <div class="card">
+      <h2>Tanggal/hari</h2>
+      <p>1 April 2026</p>
+      <p>2 April 2026</p>
+      <p>6 April 2026</p>
+      <p>7 April 2026</p>
+      <p>8 April 2026</p>
+      <p>9 April 2026</p>
+      <p>10 April 2026</p>
+    </div>
+  </div>
+
+  <!-- KEGIATAN -->
+  <div id="kegiatan" class="page hidden">
+    <div class="card">
+      <h2>Kegiatan PKL</h2>
+      <ul>
+        <li><b>1 April 2026</b>,Membuat paparan tentang Linux di canva</li>
+        <li><b>2 April 2026</b>,belajar menginstalasi debian,setting DNS server,konfigirasi DHCP server</li>
+        <li><b>6 April 2026</b>,mengulang kembali/belajar menginstalasi debian,setting DNS server,konfigirasi DHCP server</li>
+        <li><b>7 April 2026</b>,mengulang kembali/belajar menginstalasi debian,setting DNS server,konfigirasi DHCP server</li>
+        <li><b>8 April 2026</b>,membuat Topologi 4 gedung dan saling mengirim pesan/komunikasi antar p</li>
+        <li><b>9 April 2026</b>,membuat topologi 4 gedung dan berhasil mengirim PDU</li>
+        <li><b>10 April 2026</b>,Membuat website PKL</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROFIL -->
+  <div id="profil" class="page hidden">
+    <div class="card">
+      <h2>Profil</h2>
+      <p><b>Nama:</b> Irwan Heryanto</p>
+      <p><b>Asal Sekolah:</b> SMK Yadika 9 Bintara</p>
+      <p><b>Kelas:</b> XI TJKT 1</p>
+      <p><b>Tempat PKL:</b> PT. Fortunet Solusi Indonesia</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function showPage(id) {
+    let pages = document.querySelectorAll('.page');
+    pages.forEach(page => page.classList.add('hidden'));
+
+    document.getElementById(id).classList.remove('hidden');
+  }
+</script>
+
+</body>
+</html>
